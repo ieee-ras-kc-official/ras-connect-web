@@ -71,6 +71,9 @@ body:has(.superadmin-workspace) .public-site-footer { display: none; }
 .admin-result-summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 57px; color: var(--color-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .admin-event-list { background: white; border: 1px solid var(--color-line); border-radius: 9px; overflow: clip; }
 .admin-list-heading, .admin-event-row { display: grid; grid-template-columns: minmax(0, 1fr) 130px 130px 84px; align-items: center; gap: 16px; padding-inline: 20px; }
+.admin-event-list-approvals .admin-list-heading, .admin-event-list-approvals .admin-event-row { grid-template-columns: minmax(0, 1fr) 120px clamp(140px, 16vw, 200px) 84px; }
+.admin-event-sbc { min-width: 0; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.admin-sbc-mobile-label { display: none; }
 .admin-list-heading { min-height: 41px; background: #f5f2f7; font-size: 11px; font-weight: 650; color: #65596e; }
 .admin-list-heading > :last-child { text-align: right; }
 .admin-event + .admin-event { border-top: 1px solid var(--color-line); }
@@ -190,6 +193,8 @@ body:has(.superadmin-workspace) .public-site-footer { display: none; }
   .admin-status-tabs button { font-size: 11px; }
   .admin-list-heading { display: none; }
   .admin-event-row { grid-template-columns: 1fr auto; gap: 12px; padding: 17px 15px; }
+  .admin-event-list-approvals .admin-event-row { grid-template-columns: 1fr auto; }
+  .admin-sbc-mobile-label { display: block; margin-bottom: 3px; font-size: 10px; color: var(--color-muted); }
   .admin-event-identity { grid-column: 1 / -1; }
   .admin-event-thumb { display: block; width: 36px; height: 44px; }
   .admin-event-date { grid-column: 1; grid-row: 2; font-size: 11px; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 7px; }
