@@ -138,6 +138,26 @@ a {
   animation: preloader-progress 1.4s cubic-bezier(0.2, 0, 0, 1) forwards;
 }
 
+.dashboard-event-scroll {
+  scrollbar-width: auto;
+  scrollbar-color: var(--color-muted) var(--color-surface-soft);
+  scrollbar-gutter: stable;
+}
+
+.dashboard-event-scroll::-webkit-scrollbar {
+  width: 12px;
+}
+
+.dashboard-event-scroll::-webkit-scrollbar-track {
+  background: var(--color-surface-soft);
+}
+
+.dashboard-event-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border: 2px solid var(--color-surface-soft);
+  border-radius: 6px;
+}
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;

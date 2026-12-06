@@ -463,7 +463,7 @@ export function useDashboard() {
   const handleAddEvent = async (e: React.FormEvent) => {
     e.preventDefault();
     const activeChapterSlug = role === "subadmin" ? adminChapterSlug : eventChapter;
-    if (!eventName || !activeChapterSlug || !eventDate || !eventLocation) return;
+    if (!eventName || !activeChapterSlug || !eventDate || !eventLocation || uploadingEvent) return false;
     setErrorMessage("");
     setUploadingEvent(true);
 
@@ -517,10 +517,12 @@ export function useDashboard() {
               : "Event created and published successfully."
         );
         await fetchData();
+        return true;
       } else {
         toast.error(data.message || data.error || "Failed to save event.");
+        return false;
       }
-    } catch (err) { toast.error(err instanceof Error ? err.message : "Request failed. Please retry."); } finally {
+    } catch (err) { toast.error(err instanceof Error ? err.message : "Request failed. Please retry."); return false; } finally {
       setUploadingEvent(false);
     }
   };
@@ -569,11 +571,13 @@ export function useDashboard() {
         setRejectionReasonText("");
         toast.success(status === "verified" ? "Event verified and published." : "Event rejected.");
         await fetchData();
+        return true;
       } else {
         const data = await response.json();
         toast.error(data.message || data.error || "Failed to update event status.");
+        return false;
       }
-    } catch (err) { toast.error(err instanceof Error ? err.message : "Request failed. Please retry."); }
+    } catch (err) { toast.error(err instanceof Error ? err.message : "Request failed. Please retry."); return false; }
   };
 
   const handleStartEditEvent = (event: DbEvent) => {
@@ -603,6 +607,7 @@ export function useDashboard() {
     setEventRegistrationLink("");
     setEventImageFile(null);
     setEditingEventImageUrl("");
+    setEventFeatured(false);
     const fileInput = document.getElementById("event-image") as HTMLInputElement;
     if (fileInput) fileInput.value = "";
   };

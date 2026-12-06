@@ -3,6 +3,7 @@
 
 # next.js
 /.next/
+/.next-local/
 /out/
 
 # production
@@ -19,3 +20,4 @@
 cpanel_build.zip
 
 next-env.d.ts
+.vercel

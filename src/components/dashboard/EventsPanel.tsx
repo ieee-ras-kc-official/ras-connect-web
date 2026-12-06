@@ -13,7 +13,16 @@ export function EventsPanel({ dashboard }: { dashboard: ReturnType<typeof useDas
         <h2 className="text-xl font-bold uppercase tracking-tight text-ink border-b border-line pb-2 mb-4">
           Events Directory
         </h2>
-        <div className="space-y-4 max-h-[600px] overflow-y-auto pr-2 no-scrollbar">
+        <p className="mb-3 text-sm text-muted">
+          {displayedEvents.length} events · {displayedEvents.filter(event => event.status === "pending").length} pending approval.
+          {displayedEvents.length > 1 && " Scroll inside this list to see all events."}
+        </p>
+        <div
+          role="region"
+          aria-label="Events directory"
+          tabIndex={0}
+          className="dashboard-event-scroll space-y-4 max-h-[600px] overflow-y-scroll pr-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
           {displayedEvents.length === 0 ? (
             <p className="text-xs font-mono text-muted">No events logged yet.</p>
           ) : (

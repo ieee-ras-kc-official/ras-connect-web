@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T16:32:10.804146+00:00",
+  "title": "Design System: RAS Connect",
+  "extensions": {
+    "colorMeta": {
+      "brand": {
+        "role": "primary",
+        "displayName": "Brand",
+        "tonalRamp": [
+          "oklch(15% 0.1530 323.40)",
+          "oklch(26% 0.1530 323.40)",
+          "oklch(37% 0.1530 323.40)",
+          "oklch(49% 0.1530 323.40)",
+          "oklch(60% 0.1530 323.40)",
+          "oklch(72% 0.1530 323.40)",
+          "oklch(84% 0.1530 323.40)",
+          "oklch(95% 0.1530 323.40)"
+        ]
+      },
+      "brand-deep": {
+        "role": "primary",
+        "displayName": "Brand Deep",
+        "tonalRamp": [
+          "oklch(15% 0.1287 322.90)",
+          "oklch(26% 0.1287 322.90)",
+          "oklch(37% 0.1287 322.90)",
+          "oklch(49% 0.1287 322.90)",
+          "oklch(60% 0.1287 322.90)",
+          "oklch(72% 0.1287 322.90)",
+          "oklch(84% 0.1287 322.90)",
+          "oklch(95% 0.1287 322.90)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Background",
+        "tonalRamp": [
+          "oklch(15% 0.0028 308.43)",
+          "oklch(26% 0.0028 308.43)",
+          "oklch(37% 0.0028 308.43)",
+          "oklch(49% 0.0028 308.43)",
+          "oklch(60% 0.0028 308.43)",
+          "oklch(72% 0.0028 308.43)",
+          "oklch(84% 0.0028 308.43)",
+          "oklch(95% 0.0028 308.43)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(60% 0.0000 89.88)",
+          "oklch(72% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "surface-soft": {
+        "role": "neutral",
+        "displayName": "Surface Soft",
+        "tonalRamp": [
+          "oklch(15% 0.0129 321.90)",
+          "oklch(26% 0.0129 321.90)",
+          "oklch(37% 0.0129 321.90)",
+          "oklch(49% 0.0129 321.90)",
+          "oklch(60% 0.0129 321.90)",
+          "oklch(72% 0.0129 321.90)",
+          "oklch(84% 0.0129 321.90)",
+          "oklch(95% 0.0129 321.90)"
+        ]
+      },
+      "surface-strong": {
+        "role": "neutral",
+        "displayName": "Surface Strong",
+        "tonalRamp": [
+          "oklch(15% 0.0199 323.23)",
+          "oklch(26% 0.0199 323.23)",
+          "oklch(37% 0.0199 323.23)",
+          "oklch(49% 0.0199 323.23)",
+          "oklch(60% 0.0199 323.23)",
+          "oklch(72% 0.0199 323.23)",
+          "oklch(84% 0.0199 323.23)",
+          "oklch(95% 0.0199 323.23)"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.1722 16.03)",
+          "oklch(26% 0.1722 16.03)",
+          "oklch(37% 0.1722 16.03)",
+          "oklch(49% 0.1722 16.03)",
+          "oklch(60% 0.1722 16.03)",
+          "oklch(72% 0.1722 16.03)",
+          "oklch(84% 0.1722 16.03)",
+          "oklch(95% 0.1722 16.03)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0171 312.79)",
+          "oklch(26% 0.0171 312.79)",
+          "oklch(37% 0.0171 312.79)",
+          "oklch(49% 0.0171 312.79)",
+          "oklch(60% 0.0171 312.79)",
+          "oklch(72% 0.0171 312.79)",
+          "oklch(84% 0.0171 312.79)",
+          "oklch(95% 0.0171 312.79)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0215 317.70)",
+          "oklch(26% 0.0215 317.70)",
+          "oklch(37% 0.0215 317.70)",
+          "oklch(49% 0.0215 317.70)",
+          "oklch(60% 0.0215 317.70)",
+          "oklch(72% 0.0215 317.70)",
+          "oklch(84% 0.0215 317.70)",
+          "oklch(95% 0.0215 317.70)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0142 318.70)",
+          "oklch(26% 0.0142 318.70)",
+          "oklch(37% 0.0142 318.70)",
+          "oklch(49% 0.0142 318.70)",
+          "oklch(60% 0.0142 318.70)",
+          "oklch(72% 0.0142 318.70)",
+          "oklch(84% 0.0142 318.70)",
+          "oklch(95% 0.0142 318.70)"
+        ]
+      },
+      "admin-canvas": {
+        "role": "neutral",
+        "displayName": "Admin Canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0041 301.43)",
+          "oklch(26% 0.0041 301.43)",
+          "oklch(37% 0.0041 301.43)",
+          "oklch(49% 0.0041 301.43)",
+          "oklch(60% 0.0041 301.43)",
+          "oklch(72% 0.0041 301.43)",
+          "oklch(84% 0.0041 301.43)",
+          "oklch(95% 0.0041 301.43)"
+        ]
+      },
+      "admin-rail": {
+        "role": "neutral",
+        "displayName": "Admin Rail",
+        "tonalRamp": [
+          "oklch(15% 0.0102 311.18)",
+          "oklch(26% 0.0102 311.18)",
+          "oklch(37% 0.0102 311.18)",
+          "oklch(49% 0.0102 311.18)",
+          "oklch(60% 0.0102 311.18)",
+          "oklch(72% 0.0102 311.18)",
+          "oklch(84% 0.0102 311.18)",
+          "oklch(95% 0.0102 311.18)"
+        ]
+      },
+      "admin-nav-active": {
+        "role": "neutral",
+        "displayName": "Admin Nav Active",
+        "tonalRamp": [
+          "oklch(15% 0.0274 314.68)",
+          "oklch(26% 0.0274 314.68)",
+          "oklch(37% 0.0274 314.68)",
+          "oklch(49% 0.0274 314.68)",
+          "oklch(60% 0.0274 314.68)",
+          "oklch(72% 0.0274 314.68)",
+          "oklch(84% 0.0274 314.68)",
+          "oklch(95% 0.0274 314.68)"
+        ]
+      },
+      "admin-nav-hover": {
+        "role": "neutral",
+        "displayName": "Admin Nav Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0194 312.79)",
+          "oklch(26% 0.0194 312.79)",
+          "oklch(37% 0.0194 312.79)",
+          "oklch(49% 0.0194 312.79)",
+          "oklch(60% 0.0194 312.79)",
+          "oklch(72% 0.0194 312.79)",
+          "oklch(84% 0.0194 312.79)",
+          "oklch(95% 0.0194 312.79)"
+        ]
+      },
+      "admin-control-line": {
+        "role": "neutral",
+        "displayName": "Admin Control Line",
+        "tonalRamp": [
+          "oklch(15% 0.0221 309.53)",
+          "oklch(26% 0.0221 309.53)",
+          "oklch(37% 0.0221 309.53)",
+          "oklch(49% 0.0221 309.53)",
+          "oklch(60% 0.0221 309.53)",
+          "oklch(72% 0.0221 309.53)",
+          "oklch(84% 0.0221 309.53)",
+          "oklch(95% 0.0221 309.53)"
+        ]
+      },
+      "admin-field-line": {
+        "role": "neutral",
+        "displayName": "Admin Field Line",
+        "tonalRamp": [
+          "oklch(15% 0.0237 310.68)",
+          "oklch(26% 0.0237 310.68)",
+          "oklch(37% 0.0237 310.68)",
+          "oklch(49% 0.0237 310.68)",
+          "oklch(60% 0.0237 310.68)",
+          "oklch(72% 0.0237 310.68)",
+          "oklch(84% 0.0237 310.68)",
+          "oklch(95% 0.0237 310.68)"
+        ]
+      },
+      "admin-focus": {
+        "role": "neutral",
+        "displayName": "Admin Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0841 317.14)",
+          "oklch(26% 0.0841 317.14)",
+          "oklch(37% 0.0841 317.14)",
+          "oklch(49% 0.0841 317.14)",
+          "oklch(60% 0.0841 317.14)",
+          "oklch(72% 0.0841 317.14)",
+          "oklch(84% 0.0841 317.14)",
+          "oklch(95% 0.0841 317.14)"
+        ]
+      },
+      "admin-pending-bg": {
+        "role": "neutral",
+        "displayName": "Admin Pending Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0388 87.56)",
+          "oklch(26% 0.0388 87.56)",
+          "oklch(37% 0.0388 87.56)",
+          "oklch(49% 0.0388 87.56)",
+          "oklch(60% 0.0388 87.56)",
+          "oklch(72% 0.0388 87.56)",
+          "oklch(84% 0.0388 87.56)",
+          "oklch(95% 0.0388 87.56)"
+        ]
+      },
+      "admin-pending-ink": {
+        "role": "neutral",
+        "displayName": "Admin Pending Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0951 68.41)",
+          "oklch(26% 0.0951 68.41)",
+          "oklch(37% 0.0951 68.41)",
+          "oklch(49% 0.0951 68.41)",
+          "oklch(60% 0.0951 68.41)",
+          "oklch(72% 0.0951 68.41)",
+          "oklch(84% 0.0951 68.41)",
+          "oklch(95% 0.0951 68.41)"
+        ]
+      },
+      "admin-published-bg": {
+        "role": "neutral",
+        "displayName": "Admin Published Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0159 166.72)",
+          "oklch(26% 0.0159 166.72)",
+          "oklch(37% 0.0159 166.72)",
+          "oklch(49% 0.0159 166.72)",
+          "oklch(60% 0.0159 166.72)",
+          "oklch(72% 0.0159 166.72)",
+          "oklch(84% 0.0159 166.72)",
+          "oklch(95% 0.0159 166.72)"
+        ]
+      },
+      "admin-published-ink": {
+        "role": "neutral",
+        "displayName": "Admin Published Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0800 162.75)",
+          "oklch(26% 0.0800 162.75)",
+          "oklch(37% 0.0800 162.75)",
+          "oklch(49% 0.0800 162.75)",
+          "oklch(60% 0.0800 162.75)",
+          "oklch(72% 0.0800 162.75)",
+          "oklch(84% 0.0800 162.75)",
+          "oklch(95% 0.0800 162.75)"
+        ]
+      },
+      "admin-rejected-bg": {
+        "role": "neutral",
+        "displayName": "Admin Rejected Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0190 352.65)",
+          "oklch(26% 0.0190 352.65)",
+          "oklch(37% 0.0190 352.65)",
+          "oklch(49% 0.0190 352.65)",
+          "oklch(60% 0.0190 352.65)",
+          "oklch(72% 0.0190 352.65)",
+          "oklch(84% 0.0190 352.65)",
+          "oklch(95% 0.0190 352.65)"
+        ]
+      },
+      "admin-rejected-ink": {
+        "role": "neutral",
+        "displayName": "Admin Rejected Ink",
+        "tonalRamp": [
+          "oklch(15% 0.1562 9.26)",
+          "oklch(26% 0.1562 9.26)",
+          "oklch(37% 0.1562 9.26)",
+          "oklch(49% 0.1562 9.26)",
+          "oklch(60% 0.1562 9.26)",
+          "oklch(72% 0.1562 9.26)",
+          "oklch(84% 0.1562 9.26)",
+          "oklch(95% 0.1562 9.26)"
+        ]
+      },
+      "admin-danger-bg": {
+        "role": "neutral",
+        "displayName": "Admin Danger Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0108 10.33)",
+          "oklch(26% 0.0108 10.33)",
+          "oklch(37% 0.0108 10.33)",
+          "oklch(49% 0.0108 10.33)",
+          "oklch(60% 0.0108 10.33)",
+          "oklch(72% 0.0108 10.33)",
+          "oklch(84% 0.0108 10.33)",
+          "oklch(95% 0.0108 10.33)"
+        ]
+      },
+      "admin-danger-ink": {
+        "role": "neutral",
+        "displayName": "Admin Danger Ink",
+        "tonalRamp": [
+          "oklch(15% 0.1600 15.05)",
+          "oklch(26% 0.1600 15.05)",
+          "oklch(37% 0.1600 15.05)",
+          "oklch(49% 0.1600 15.05)",
+          "oklch(60% 0.1600 15.05)",
+          "oklch(72% 0.1600 15.05)",
+          "oklch(84% 0.1600 15.05)",
+          "oklch(95% 0.1600 15.05)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "admin-headline": {
+        "displayName": "Admin Headline",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      },
+      "admin-body": {
+        "displayName": "Admin Body",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      },
+      "admin-description": {
+        "displayName": "Admin Description",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      },
+      "admin-section-title": {
+        "displayName": "Admin Section Title",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      },
+      "admin-label": {
+        "displayName": "Admin Label",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      },
+      "admin-meta": {
+        "displayName": "Admin Meta",
+        "purpose": "Superadmin workspace only; see DESIGN.md hierarchy."
+      }
+    },
+    "shadows": [
+      {
+        "name": "public-soft",
+        "value": "0 16px 40px rgba(97, 17, 106, 0.08)",
+        "purpose": "Existing global token; not applied to workspace panels."
+      },
+      {
+        "name": "public-lift",
+        "value": "0 24px 60px rgba(97, 17, 106, 0.12)",
+        "purpose": "Existing global token; not applied to workspace panels."
+      }
+    ],
+    "motion": [
+      {
+        "name": "admin-control-transition",
+        "value": "background-color 150ms, border-color 150ms",
+        "purpose": "Workspace button state feedback."
+      },
+      {
+        "name": "global-reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Global animation and transition duration under prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "global-brand-ease",
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "Existing global easing token; does not replace default button transition easing."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "admin-wide",
+        "value": "min-width: 1600px"
+      },
+      {
+        "name": "admin-compact-desktop",
+        "value": "max-width: 1199px"
+      },
+      {
+        "name": "admin-mobile-navigation",
+        "value": "max-width: 959px"
+      },
+      {
+        "name": "admin-phone",
+        "value": "max-width: 599px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "admin-button-primary",
+      "description": "Conventional labeled action with clear state feedback. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><button class=\"ds-button\">Save changes</button></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-superadmin-workspace .ds-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid #d8d0df;border-radius:6px;font-family:inherit;font-size:12px;font-weight:650;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-superadmin-workspace .ds-button:focus-visible{outline:3px solid rgba(97,17,106,.38);outline-offset:3px;}.ds-superadmin-workspace .ds-button:disabled{opacity:.5;cursor:not-allowed}@media(max-width:599px){.ds-superadmin-workspace .ds-button{min-height:42px}}@media(prefers-reduced-motion:reduce){.ds-superadmin-workspace .ds-button{transition-duration:.01ms}}.ds-superadmin-workspace .ds-button{background:var(--color-brand,#61116a);border-color:var(--color-brand,#61116a);color:white}.ds-superadmin-workspace .ds-button:hover:not(:disabled){background:var(--color-brand-deep,#42004a);border-color:var(--color-brand-deep,#42004a)}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "admin-button-secondary",
+      "description": "Conventional labeled action with clear state feedback. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><button class=\"ds-button\">Cancel</button></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-superadmin-workspace .ds-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid #d8d0df;border-radius:6px;font-family:inherit;font-size:12px;font-weight:650;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-superadmin-workspace .ds-button:focus-visible{outline:3px solid rgba(97,17,106,.38);outline-offset:3px;}.ds-superadmin-workspace .ds-button:disabled{opacity:.5;cursor:not-allowed}@media(max-width:599px){.ds-superadmin-workspace .ds-button{min-height:42px}}@media(prefers-reduced-motion:reduce){.ds-superadmin-workspace .ds-button{transition-duration:.01ms}}.ds-superadmin-workspace .ds-button{background:white;color:var(--color-ink,#1d1820)}.ds-superadmin-workspace .ds-button:hover:not(:disabled){background:#f8f4fa;border-color:#b49bc2}"
+    },
+    {
+      "name": "Danger action",
+      "kind": "button",
+      "refersTo": "admin-button-danger",
+      "description": "Conventional labeled action with clear state feedback. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><button class=\"ds-button\">Reject event</button></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-superadmin-workspace .ds-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid #d8d0df;border-radius:6px;font-family:inherit;font-size:12px;font-weight:650;cursor:pointer;transition:background-color 150ms,border-color 150ms}.ds-superadmin-workspace .ds-button:focus-visible{outline:3px solid rgba(97,17,106,.38);outline-offset:3px;}.ds-superadmin-workspace .ds-button:disabled{opacity:.5;cursor:not-allowed}@media(max-width:599px){.ds-superadmin-workspace .ds-button{min-height:42px}}@media(prefers-reduced-motion:reduce){.ds-superadmin-workspace .ds-button{transition-duration:.01ms}}.ds-superadmin-workspace .ds-button{background:#fff5f6;color:#a1243d;border-color:#dfb5bf}.ds-superadmin-workspace .ds-button:hover:not(:disabled){background:#fce9ed;border-color:#a1243d}"
+    },
+    {
+      "name": "Editor field",
+      "kind": "input",
+      "refersTo": "admin-field",
+      "description": "Visible label and native text entry. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><label class=\"ds-field-label\" for=\"ds-title\">Event title</label><input class=\"ds-field\" id=\"ds-title\" placeholder=\"Give the event a clear title\"></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-field-label{display:block;font-size:12px;font-weight:650;margin-bottom:7px}.ds-field{width:100%;min-height:42px;border:1px solid #dcd3e3;border-radius:5px;background:white;padding:10px;font-family:inherit;font-size:13px;color:var(--color-ink,#1d1820);accent-color:var(--color-brand,#61116a);caret-color:var(--color-brand,#61116a)}.ds-field::placeholder{color:var(--color-muted,#6f6672)}.ds-field:focus-visible{outline:3px solid rgba(97,17,106,.38);outline-offset:3px;}"
+    },
+    {
+      "name": "Workspace destination",
+      "kind": "nav",
+      "refersTo": "admin-nav-active",
+      "description": "Active rail destination and pending count; responsive shell uses a native select. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><nav class=\"ds-nav\" aria-label=\"Workspace\"><a class=\"ds-destination\" href=\"#approvals\" aria-current=\"page\">Event approvals <span class=\"ds-count\">8</span></a><a class=\"ds-destination\" href=\"#library\">Event library</a></nav></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-nav{padding:12px;background:#f1edf4}.ds-destination{display:flex;align-items:center;gap:10px;min-height:44px;margin:3px 0;padding:10px 12px;border-radius:7px;color:#5f5667;font-size:13px;font-weight:600;text-decoration:none}.ds-destination:hover{background:#e8e0ed;color:var(--color-brand-deep,#42004a)}.ds-destination[aria-current=\"page\"]{background:#e5d9eb;color:var(--color-brand,#61116a)}.ds-destination:focus-visible{outline:3px solid rgba(97,17,106,.38);outline-offset:3px;}.ds-count{margin-left:auto;padding:1px 6px;min-width:23px;text-align:center;background:var(--color-brand,#61116a);color:white;border-radius:4px;font-size:11px;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Publication badge",
+      "kind": "chip",
+      "refersTo": "admin-status-pending",
+      "description": "Noninteractive status with text and a dot; no hover action. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><span class=\"ds-status\">Awaiting review</span></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-status{display:inline-flex;align-items:center;gap:5px;padding:4px 7px;border-radius:4px;font-size:10px;font-weight:650;white-space:nowrap;background:#fff3d7;color:#805215}.ds-status::before{content:\"\";width:5px;height:5px;border-radius:50%;background:currentColor}"
+    },
+    {
+      "name": "Form surface",
+      "kind": "card",
+      "refersTo": "admin-panel",
+      "description": "Quiet bordered working container; static surface has no hover action. Scoped to the superadmin workspace.",
+      "html": "<div class=\"ds-superadmin-workspace\"><section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Event details</h2><p class=\"ds-panel-copy\">Update event information and save your changes.</p></section></div>",
+      "css": ".ds-superadmin-workspace{font-family:var(--font-sans, \"Manrope Variable\", \"Manrope\", sans-serif);color:var(--color-ink,#1d1820);font-size:14px;line-height:1.5}.ds-panel{padding:24px;border:1px solid var(--color-line,#e7e0e9);border-radius:9px;background:white}.ds-panel-title{font-size:15px;font-weight:700;margin:0 0 22px}.ds-panel-copy{font-size:13px;line-height:1.7;color:var(--color-muted,#6f6672);margin:0}@media(max-width:599px){.ds-panel{padding:20px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Approval Desk",
+    "overview": "RAS Connect retains its existing purple identity and Manrope typography. Within `.superadmin-workspace`, the interface is a calm, conventional administrative desk: pale purple navigation, white working surfaces, compact sentence-case labels and explicit review actions. The user confirmed this direction and direct implementation in code.\n\nAdmin-prefixed tokens, layout patterns and components in this document apply only inside `.superadmin-workspace`. Existing public colors and fonts in `src/app/globals.css` remain authoritative; this is not a public-site redesign. The reviewed UI scope received a ship verdict. Final lint, TypeScript, five dashboard tests, production build and native HTTP/security route checks passed. No new shipping rasters are introduced; `.impeccable/review` screenshots are evidence only.",
+    "keyCharacteristics": [
+      "Purple brand with white working surfaces.",
+      "Readable, compact lists and native controls.",
+      "Status expressed in words and restrained semantic color.",
+      "Focused editors and visible keyboard feedback."
+    ],
+    "rules": [
+      {
+        "name": "The Workspace Boundary Rule",
+        "body": "Apply admin-specific tokens, geometry and component treatments only within `.superadmin-workspace`; preserve public and chapter-admin design authority.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Has Words Rule",
+        "body": "Pair semantic status color with the explicit labels Awaiting review, Published or Rejected.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Workspace Rule",
+        "body": "Separate working surfaces with quiet borders and tonal fills; do not apply public ambient shadows to the admin list and form panels.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the existing purple branding and Manrope family.",
+      "Do scope admin-specific layout and component styling to `.superadmin-workspace`.",
+      "Do retain native selects, visible labels, keyboard focus and disabled feedback.",
+      "Do keep public and chapter-admin behavior and styling under their existing authority.",
+      "Do use source code as the design authority and review screenshots as evidence."
+    ],
+    "donts": [
+      "Don't introduce a global public-site redesign through these admin tokens.",
+      "Don't rely on color alone to communicate publication state.",
+      "Don't add new shipping raster assets for this workspace.",
+      "Don't extend the reviewed UI ship verdict beyond the verified superadmin scope."
+    ]
+  }
+}

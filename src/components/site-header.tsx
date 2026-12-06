@@ -65,11 +65,11 @@ export function SiteHeader() {
     <>
       <a
         href="#main-content"
-        className="fixed left-4 top-3 z-[70] -translate-y-24 rounded-[10px] bg-brand px-4 py-2 text-sm font-semibold text-white transition-transform focus:translate-y-0"
+        className="public-site-header fixed left-4 top-3 z-[70] -translate-y-24 rounded-[10px] bg-brand px-4 py-2 text-sm font-semibold text-white transition-transform focus:translate-y-0"
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-40 h-[var(--header-height)] border-b border-line/80 bg-background/95 backdrop-blur-md">
+      <header className="public-site-header sticky top-0 z-40 h-[var(--header-height)] border-b border-line/80 bg-background/95 backdrop-blur-md">
         <div className="page-container flex h-full items-center justify-between gap-5">
           <Link
             href="/"
@@ -142,7 +142,7 @@ export function SiteHeader() {
             animate={{ opacity: 1, y: 0 }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -8 }}
             transition={{ duration: 0.28, ease: [0.2, 0, 0, 1] }}
-            className="fixed inset-x-0 bottom-0 top-[var(--header-height)] z-30 bg-background px-5 py-8 md:hidden"
+            className="public-site-header fixed inset-x-0 bottom-0 top-[var(--header-height)] z-30 bg-background px-5 py-8 md:hidden"
           >
             <ul className="mx-auto flex max-w-md flex-col">
               {items.map((item, index) => {

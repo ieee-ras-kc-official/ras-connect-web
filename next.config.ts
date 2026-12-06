@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
+  distDir: process.env.RAS_LOCAL_SANDBOX === "1" ? ".next-local" : ".next",
   turbopack: { root: process.cwd() },
   trailingSlash: true,
   poweredByHeader: false,

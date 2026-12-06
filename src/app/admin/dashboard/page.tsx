@@ -1,4 +1,6 @@
 "use client";
+import { Suspense } from "react";
+import { SuperadminWorkspace } from "@/components/dashboard/SuperadminWorkspace";
 import { ClusterManagerPanel } from "@/components/cluster-manager-panel";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { AccountPanel } from "@/components/dashboard/AccountPanel";
@@ -10,8 +12,11 @@ import { useDashboard } from "@/hooks/use-dashboard";
 import { isEventPassed } from "@/utils/date";
 import { Calendar, ClipboardText, Key, List, ShieldCheck, SignOut, SquaresFour, Users } from "@phosphor-icons/react";
 export default function AdminDashboardPage() {
+  return <Suspense fallback={<p role="status" className="p-8">Loading workspace…</p>}><AdminDashboardContent /></Suspense>;
+}
+function AdminDashboardContent() {
   const dashboard = useDashboard();
-  const { loading, adminUser, role, chapters, errorMessage, activeTab, setActiveTab, confirmModal, setConfirmModal, fetchData, handleSignOut, displayedChapters, displayedEvents, mustChangePassword } = dashboard;
+  const { loading, adminUser, role, errorMessage, handleSignOut, mustChangePassword } = dashboard;
   if (loading) {
     return (
       <div className="min-h-[60vh] flex flex-col items-center justify-center">
@@ -78,6 +83,12 @@ export default function AdminDashboardPage() {
     );
   }
 
+  if (role === "superadmin") return <SuperadminWorkspace dashboard={dashboard} />;
+  return <ChapterDashboard dashboard={dashboard} />;
+}
+
+function ChapterDashboard({ dashboard }: { dashboard: ReturnType<typeof useDashboard> }) {
+  const { adminUser, role, chapters, errorMessage, activeTab, setActiveTab, confirmModal, setConfirmModal, fetchData, handleSignOut, displayedChapters, displayedEvents } = dashboard;
   return (
     <div className="page-container py-12 md:py-16">
       {/* Top Header */}

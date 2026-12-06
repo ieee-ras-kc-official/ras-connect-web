@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-line bg-surface">
+    <footer className="public-site-footer border-t border-line bg-surface">
       {/* Top Grid Area */}
       <div className="page-container py-12 md:py-16 grid gap-8 grid-cols-1 md:grid-cols-12">
         {/* Col 1: Brand & Logo */}
